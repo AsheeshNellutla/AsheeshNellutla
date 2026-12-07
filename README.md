@@ -50,9 +50,9 @@ Healthcare-tech background. Turning open-ended business questions into clear, cl
 | Project | What it does | Stack |
 |---|---|---|
 | [Medicare Claims Analytics: Diabetes Adherence, Persistence & Therapy Escalation](https://github.com/AsheeshNellutla/medicare-diabetes-adherence) | Claims pipeline on CMS synthetic Medicare data (515K Part D prescription fills and 1.75M medical claims) measuring Type 2 diabetes adherence; traced an apparent insulin persistence gap to dispensing patterns (shorter supplies), not patient behavior | SQL, Python, NLM RxNav API |
-| Attention Mechanism Benchmarking in Clinical QA (IJCAI 2025) | Benchmarked Multi-Token Attention against standard attention on 2,000 clinical question-answer pairs; the simpler standard model won, by up to 7.7 points | Python, PyTorch |
-| Risk Classification in SEC Filings & Legal Contracts | NLP pipeline built to speed up manual review of regulatory filings and contracts: classifies SEC 10-K/10-Q filings by risk level and detects key clauses in legal contracts | Python, PyTorch, NLP, Transformers |
-| Data-Driven Mortality Analysis | Clustered 1.5M+ WHO health records to find regional disease-burden patterns, with Power BI dashboards for public health decisions | Python, Power BI, Clustering |
+| [Attention Mechanism Benchmarking in Clinical QA (IJCAI 2025)] (https://github.com/AsheeshNellutla/mta-clinical-qa) | Benchmarked Multi-Token Attention against standard attention on 2,000 clinical question-answer pairs; the simpler standard model won, by up to 7.7 points | Python, PyTorch |
+| [Risk Classification in SEC Filings & Legal Contracts] ()| NLP pipeline built to speed up manual review of regulatory filings and contracts: classifies SEC 10-K/10-Q filings by risk level and detects key clauses in legal contracts | Python, PyTorch, NLP, Transformers |
+| [Data-Driven Mortality Analysis] () | Clustered 1.5M+ WHO health records to find regional disease-burden patterns, with Power BI dashboards for public health decisions | Python, Power BI, Clustering |
 
 ## Experience highlights
 
