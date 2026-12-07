@@ -63,5 +63,5 @@ Healthcare-tech background. Turning open-ended business questions into clear, cl
 
 ## Education
 
-- **M.S., Data Science & Analytics Engineering**, Northeastern University, Seattle (2024 to 2026), GPA 3.9/4.0
-- **B.Tech, Computer Science**, Vishwakarma Institute of Technology, Pune (2017 to 2021)
+- **Master of Science, Data Science & Analytics Engineering**, Northeastern University, Seattle (2024 to 2026), GPA 3.9/4.0
+- **Bachelor of Technology, Computer Science**, Vishwakarma Institute of Technology, Pune (2017 to 2021)
