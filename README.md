@@ -4,7 +4,7 @@
 
 Healthcare-tech background. Turning open-ended business questions into clear, client-ready recommendations.
 
-[![Email](https://img.shields.io/badge/Email-asheesh.nellutla%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:asheesh.nellutla9@gmail.com)
+[![Email](https://img.shields.io/badge/Email-asheesh.nellutla9%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:asheesh.nellutla9@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Asheesh%20Nellutla-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asheesh-nellutla/)
 ![Location](https://img.shields.io/badge/Location-Seattle%2C%20WA-1B1F3B?style=flat-square&logo=googlemaps&logoColor=white)
 ![IJCAI 2025](https://img.shields.io/badge/IJCAI-2025%20Published-2FA37A?style=flat-square)
