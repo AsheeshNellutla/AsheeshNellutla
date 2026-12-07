@@ -1,30 +1,22 @@
-<!-- Profile README for github.com/YOUR-GITHUB-USERNAME
-     Replace YOUR-GITHUB-USERNAME and YOUR-LINKEDIN-URL before publishing. -->
+# Hi, I'm Asheesh Nellutla 👋
 
-<h1 align="center">Hi, I'm Asheesh Nellutla 👋</h1>
+**Business Analyst · Data Analytics · Business Intelligence**
 
-<p align="center">
-  <b>Business Analyst · Healthcare Analytics · Business Intelligence</b><br>
-  I turn ambiguous business questions into clear, client-ready recommendations.
-</p>
+Healthcare-tech background. Turning open-ended business questions into clear, client-ready recommendations.
 
-<p align="center">
-  <a href="mailto:asheesh.nellutla@gmail.com"><img src="https://img.shields.io/badge/Email-asheesh.nellutla%40gmail.com-4B4ACF?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="YOUR-LINKEDIN-URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Location-Seattle%2C%20WA-1B1F3B?style=flat-square&logo=googlemaps&logoColor=white" alt="Seattle, WA">
-  <img src="https://img.shields.io/badge/IJCAI-2025%20Published-2FA37A?style=flat-square" alt="IJCAI 2025">
-</p>
-
----
+[![Email](https://img.shields.io/badge/Email-asheesh.nellutla%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:asheesh.nellutla9@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Asheesh%20Nellutla-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asheesh-nellutla/)
+![Location](https://img.shields.io/badge/Location-Seattle%2C%20WA-1B1F3B?style=flat-square&logo=googlemaps&logoColor=white)
+![IJCAI 2025](https://img.shields.io/badge/IJCAI-2025%20Published-2FA37A?style=flat-square)
 
 ## About me
 
-- 📊 **3+ years** in healthcare technology, business intelligence and analytics
-- 🧭 Led **3 product initiatives** end to end as a de facto Product Owner, growing daily active users **23% in 4 months**
+- 📊 3 years across healthcare technology, business intelligence and analytics
+- 🧭 Led 3 product initiatives end to end as a de facto Product Owner, growing daily active users 23% in 4 months
 - 🏥 Healthcare claims work: medication adherence, persistence and therapy escalation on Medicare data
-- 📄 Published research at **IJCAI 2025** on attention mechanisms in clinical question answering
-- 🎓 M.S. in Data Science & Analytics Engineering, **Northeastern University** (GPA 3.9/4.0), Teaching Assistant for 60+ graduate students
-- 🔭 Currently a **Research Analyst at Humanitarians AI**, validating AI data quality and building explainable fraud-detection models
+- 📄 Published research at IJCAI 2025 on attention mechanisms in clinical question answering
+- 🎓 M.S. in Data Science & Analytics Engineering, Northeastern University (GPA 3.9/4.0), Teaching Assistant for 60+ graduate students
+- 🔭 Currently a Research Analyst at Humanitarians AI, validating AI data quality and building explainable bot-detection models
 
 ## Tools I work with
 
@@ -41,7 +33,7 @@
 **Machine learning & NLP**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/Model%20Evaluation-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![NLP](https://img.shields.io/badge/NLP-4B4ACF?style=flat-square)
 
 **Data & cloud**
@@ -57,18 +49,15 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| **Medicare Claims Analytics: Diabetes Adherence, Persistence & Therapy Escalation** | Claims pipeline on CMS synthetic Medicare data: 515K Part D prescription fills and 1.75M medical claims, measuring adherence for Type 2 diabetes patients and tracing an early persistence anomaly to its root cause | SQL, Python, NLM RxNav API |
-| **Attention Mechanism Benchmarking in Clinical QA** *(IJCAI 2025)* | Benchmarked an alternative attention mechanism against standard transformers on 2,000 clinical question-answer pairs, finding differences of up to 7.7 points | Python, PyTorch |
-| **Risk Classification in SEC Filings & Legal Contracts** | NLP pipeline that flags risk-relevant clauses in regulatory filings and contracts to cut manual review time | Python, PyTorch, NLP, LLMs |
-| **Data-Driven Mortality Analysis** | Clustered 1.5M+ WHO health records to find regional disease-burden patterns, with Power BI dashboards for public health decisions | Python, Power BI, Clustering |
-
-<!-- Link each project name to its repo once uploaded, e.g.
-     [**Medicare Claims Analytics**](https://github.com/YOUR-GITHUB-USERNAME/medicare-claims-analytics) -->
+| [Medicare Claims Analytics: Diabetes Adherence, Persistence & Therapy Escalation](https://github.com/AsheeshNellutla/medicare-diabetes-adherence) | Claims pipeline on CMS synthetic Medicare data (515K Part D prescription fills and 1.75M medical claims) measuring Type 2 diabetes adherence; traced an apparent insulin persistence gap to dispensing patterns (shorter supplies), not patient behavior | SQL, Python, NLM RxNav API |
+| Attention Mechanism Benchmarking in Clinical QA (IJCAI 2025) | Benchmarked Multi-Token Attention against standard attention on 2,000 clinical question-answer pairs; the simpler standard model won, by up to 7.7 points | Python, PyTorch |
+| Risk Classification in SEC Filings & Legal Contracts | NLP pipeline built to speed up manual review of regulatory filings and contracts: classifies SEC 10-K/10-Q filings by risk level and detects key clauses in legal contracts | Python, PyTorch, NLP, Transformers |
+| Data-Driven Mortality Analysis | Clustered 1.5M+ WHO health records to find regional disease-burden patterns, with Power BI dashboards for public health decisions | Python, Power BI, Clustering |
 
 ## Experience highlights
 
-- **Research Analyst, Humanitarians AI** (Aug 2026 to present): validated an AI data-quality initiative on 603K+ records against a pre-registered ≥0.90 threshold, scoring 0.96; built a fraud-detection classifier on a 229,573-user benchmark; benchmarked 10 competing platforms ($89 to $2,350/mo)
-- **Business Analyst, Lillia** (Jun 2022 to Aug 2024): AI-powered digital healthcare platform for chronic disease management; product ownership, user research, SQL/Python/regression analysis, financial models and Power BI dashboards
+- **Research Analyst, Humanitarians AI** (Aug 2026 to present): validated an AI data-quality initiative on 603K+ records against a pre-registered ≥0.90 threshold, scoring 0.96; built a bot-detection classifier on a 229,573-user benchmark; benchmarked 10 competing platforms ($89 to $2,350/mo)
+- **Business Analyst, Lillia** (Jun 2022 to Aug 2024): digital health platform for chronic disease management; led onboarding, diet-plan and health-assessment initiatives that grew DAU 23% in 4 months; churn analysis drove an onboarding redesign validated by A/B testing; built financial models and Power BI dashboards
 - **Business Analyst Intern, Merkle Sokrati** (Mar 2022 to May 2022): benchmarked 50+ marketing campaigns, contributing to a 12% ROI improvement
 - **BI Developer Intern, Comsense Technologies** (Oct 2021 to Feb 2022): KPI dashboards benchmarking revenue across 100+ SKUs
 
@@ -76,12 +65,3 @@
 
 - **M.S., Data Science & Analytics Engineering**, Northeastern University, Seattle (2024 to 2026), GPA 3.9/4.0
 - **B.Tech, Computer Science**, Vishwakarma Institute of Technology, Pune (2017 to 2021)
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&hide_border=true&title_color=4B4ACF&icon_color=2FA37A&text_color=1B1F3B&bg_color=F6F7FB" alt="GitHub stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&hide_border=true&title_color=4B4ACF&text_color=1B1F3B&bg_color=F6F7FB" alt="Top languages" height="160">
-</p>
-
-<p align="center"><i>Open to Business Analyst, BI Analyst and healthcare analytics roles. Let's talk: asheesh.nellutla@gmail.com</i></p>
