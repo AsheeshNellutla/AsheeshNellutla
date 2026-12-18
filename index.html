@@ -310,6 +310,16 @@ h2 { color: var(--accent); }
 .clist small { color: var(--green-100); }
 .contact :focus-visible { outline-color: #FFFFFF; }
 
+/* step affordance */
+.steps-hint { margin-bottom: var(--s-200); }
+.step { grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; background: var(--surface); border-color: var(--line); }
+.step .go { width: 32px; height: 32px; border-radius: var(--r-full); display: grid; place-items: center; transition: transform var(--dur-hover) var(--ease), background-color var(--dur-hover) var(--ease); }
+.step .go::before { content: ""; width: 8px; height: 8px; border-right: 2px solid var(--text-3); border-top: 2px solid var(--text-3); transform: translateX(-2px) rotate(45deg); transition: border-color var(--dur-hover) var(--ease); }
+.step:hover .go { transform: translateX(4px); }
+.step:hover .go::before, .step[aria-selected="true"] .go::before { border-color: var(--accent); }
+@media (max-width: 900px) { .step .go::before { transform: translateY(-2px) rotate(135deg); } .step:hover .go { transform: translateY(4px); } }
+@media (prefers-reduced-motion: reduce) { .step:hover .go { transform: none; } }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .js .reveal { transform: none; }
@@ -335,8 +345,7 @@ h2 { color: var(--accent); }
         <li style="--i:2"><a class="title-4" href="#projects">Projects</a></li>
         <li style="--i:3"><a class="title-4" href="#skills">Skills</a></li>
         <li style="--i:4"><a class="title-4" href="#education">Education</a></li>
-        <li style="--i:5"><a class="title-4 dl-resume" href="Asheesh_Nellutla_Resume.pdf" download="Asheesh_Nellutla_Resume.pdf">Resume</a></li>
-        <li style="--i:6"><a class="btn btn--primary button-sm" href="#contact">Hire me</a></li>
+        <li style="--i:5"><a class="btn btn--primary button-sm" href="#contact">Hire me</a></li>
       </ul>
     </nav>
   </div>
@@ -350,7 +359,6 @@ h2 { color: var(--accent); }
         <p class="sub body-3">Analytical professional with a consulting mindset, turning unstructured business problems into clear, data-driven decisions. I’ve built financial models, dashboards, and automated reporting pipelines with SQL, Python, and Power BI, and led product initiatives at a healthcare AI startup. Looking to bring the same rigor to high-impact business problems.</p>
         <div class="actions">
           <a class="btn btn--primary button-md" href="mailto:asheesh.nellutla9@gmail.com">Email me</a>
-          <a class="btn button-md dl-resume" href="Asheesh_Nellutla_Resume.pdf" download="Asheesh_Nellutla_Resume.pdf">Download resume</a>
           <a class="btn btn--icon" href="https://www.linkedin.com/in/asheesh-nellutla" target="_blank" rel="noopener" aria-label="LinkedIn profile" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11z"/></svg></a>
           <a class="btn btn--icon" href="https://github.com/AsheeshNellutla" target="_blank" rel="noopener" aria-label="GitHub profile" title="GitHub"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
         </div>
@@ -400,10 +408,13 @@ h2 { color: var(--accent); }
         <p class="body-3">Most business questions arrive fuzzy. Pinning them down first is what makes the analysis worth acting on.</p>
       </div>
       <div class="how">
-        <div class="steps" role="tablist" aria-label="Steps, shown on the Medicare claims project">
-          <button class="step" role="tab" id="tab-q" aria-controls="panel-q" aria-selected="true"><span class="n caption-4">1</span><span><span class="t title-3">Frame the question</span><span class="body-6">Agree with stakeholders on the decision the answer should drive.</span></span></button>
-          <button class="step" role="tab" id="tab-d" aria-controls="panel-d" aria-selected="false" tabindex="-1"><span class="n caption-4">2</span><span><span class="t title-3">Dig into the data</span><span class="body-6">SQL, Python, and statistical testing on the right sources.</span></span></button>
-          <button class="step" role="tab" id="tab-a" aria-controls="panel-a" aria-selected="false" tabindex="-1"><span class="n caption-4">3</span><span><span class="t title-3">Make it actionable</span><span class="body-6">Dashboards, models, presentations, and plain-language recommendations.</span></span></button>
+        <div>
+          <p class="steps-hint caption-2 muted">Select a step to see it on my Medicare claims project</p>
+          <div class="steps" role="tablist" aria-label="Steps, shown on the Medicare claims project">
+          <button class="step" role="tab" id="tab-q" aria-controls="panel-q" aria-selected="true"><span class="n caption-4">1</span><span><span class="t title-3">Frame the question</span><span class="body-6">Agree with stakeholders on the decision the answer should drive.</span></span><span class="go" aria-hidden="true"></span></button>
+          <button class="step" role="tab" id="tab-d" aria-controls="panel-d" aria-selected="false" tabindex="-1"><span class="n caption-4">2</span><span><span class="t title-3">Dig into the data</span><span class="body-6">SQL, Python, and statistical testing on the right sources.</span></span><span class="go" aria-hidden="true"></span></button>
+          <button class="step" role="tab" id="tab-a" aria-controls="panel-a" aria-selected="false" tabindex="-1"><span class="n caption-4">3</span><span><span class="t title-3">Make it actionable</span><span class="body-6">Dashboards, models, presentations, and plain-language recommendations.</span></span><span class="go" aria-hidden="true"></span></button>
+          </div>
         </div>
         <div class="card case">
           <div class="panel" role="tabpanel" id="panel-q" aria-labelledby="tab-q">
@@ -556,7 +567,7 @@ h2 { color: var(--accent); }
           <p>Teaching Assistant for Data Mining, Database Management, and Foundations of Data Analytics, mentoring 60+ graduate students.</p>
         </article>
         <article class="card body-3">
-          <h3 class="heading-6">Bachelor of Technology in Computer Science</h3>
+          <h3 class="heading-6">Bachelor of Technology (B.Tech) in Computer Science</h3>
           <p class="body-6 muted">Vishwakarma Institute of Technology, Pune, India. Aug 2017 to Jun 2021</p>
         </article>
       </div>
@@ -571,7 +582,6 @@ h2 { color: var(--accent); }
           <p class="lead body-3">Email is the fastest way to reach me.</p>
           <div class="actions">
             <a class="btn btn--primary button-md" href="mailto:asheesh.nellutla9@gmail.com">Email me</a>
-            <a class="btn button-md dl-resume" href="Asheesh_Nellutla_Resume.pdf" download="Asheesh_Nellutla_Resume.pdf">Download resume</a>
           </div>
         </div>
         <ul class="clist body-5">
