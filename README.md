@@ -1,6 +1,6 @@
 # Hi, I'm Asheesh Nellutla 👋
 
-**Business Analyst · Data Analytics · Business Intelligence**
+**Business Analyst · Data Analytics · Product Analytics · Business Intelligence**
 
 Healthcare-tech background. I take open-ended business questions, find answers in data, and hand back recommendations to act on.
 
