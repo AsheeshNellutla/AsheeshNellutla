@@ -239,6 +239,7 @@ a:hover { color: var(--accent-hover); }
 .tags { margin-top: var(--s-200); display: flex; flex-wrap: wrap; gap: var(--s-75); list-style: none; padding: 0 !important; }
 .tags li { padding: var(--s-25) var(--s-75); border: 1px solid var(--line); border-radius: var(--r-md); color: var(--text-2); }
 .tags--grid { display: grid; grid-template-columns: repeat(2, max-content); }
+.gh { flex-shrink: 0; }
 .project .repo { margin-top: auto; padding-top: var(--s-300); }
 .project.wide .repo { margin-top: var(--s-300); padding-top: 0; }
 @media (max-width: 900px) { .projects { grid-template-columns: minmax(0, 1fr); } .project.wide { grid-template-columns: minmax(0, 1fr); gap: var(--s-300); } .project.wide .figs { flex-direction: row; } }
@@ -499,7 +500,7 @@ h2 { color: var(--accent); }
               <li>Found the persistence gap between insulin and metformin came from supply length at dispensing, not patient behavior.</li>
             </ul>
             <ul class="tags tags--grid caption-4"><li>SQL</li><li>Python</li><li>NLM RxNav API</li><li>Claims analytics</li><li>Cohort design</li><li>Adherence analytics</li><li>Survival analysis</li></ul>
-            <p class="repo"><a class="btn button-sm" href="https://github.com/AsheeshNellutla/medicare-diabetes-adherence" target="_blank" rel="noopener">View code on GitHub</a></p>
+            <p class="repo"><a class="btn button-sm" href="https://github.com/AsheeshNellutla/medicare-diabetes-adherence" target="_blank" rel="noopener" aria-label="Medicare claims analytics on GitHub"><svg class="gh" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>GitHub</a></p>
           </div>
         </article>
         <article class="card project" id="proj-ijcai">
@@ -511,6 +512,7 @@ h2 { color: var(--accent); }
           <h3 class="heading-6">Attention mechanism benchmarking in clinical question answering</h3>
           <p class="body-3">Benchmarked Multi-Token Attention against standard attention on 2,000 clinical question-answer pairs; the simpler standard model outperformed it by up to 7.7 points.</p>
           <ul class="tags caption-4"><li>Python</li><li>PyTorch</li><li>NLP</li><li>Qwen</li><li>MedQuAD</li></ul>
+          <p class="repo"><a class="btn button-sm" href="https://github.com/AsheeshNellutla/mta-clinical-qa" target="_blank" rel="noopener" aria-label="Attention mechanism benchmarking on GitHub"><svg class="gh" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>GitHub</a></p>
         </article>
         <article class="card project" id="proj-sec">
           <div class="figs">
@@ -520,7 +522,7 @@ h2 { color: var(--accent); }
           <h3 class="heading-6">Risk classification in SEC filings and legal contracts</h3>
           <p class="body-3">Two NLP tasks on legal and regulatory text. Contract clause detection: fine-tuned LegalBERT reached 0.886 macro F1 on unseen CUAD contracts vs. 0.843 for TF-IDF, with half the false alarms at 90% recall. SEC filing risk classification: holding out whole companies dropped the best macro F1 from 0.74 to 0.51, showing that random splits let models recognize companies rather than learn risk.</p>
           <ul class="tags caption-4"><li>Python</li><li>PyTorch</li><li>scikit-learn</li><li>LegalBERT</li><li>BiLSTM</li></ul>
-          <p class="repo"><a class="btn button-sm" href="https://github.com/AsheeshNellutla/sec-risk-clause-detection" target="_blank" rel="noopener">View code on GitHub</a></p>
+          <p class="repo"><a class="btn button-sm" href="https://github.com/AsheeshNellutla/sec-risk-clause-detection" target="_blank" rel="noopener" aria-label="Risk classification project on GitHub"><svg class="gh" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>GitHub</a></p>
         </article>
       </div>
     </div>
